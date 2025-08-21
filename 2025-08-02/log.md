@@ -24,3 +24,26 @@ but I did, a little.
 for me.  
 
 – R
+# 2025-08-21 — Vectors, Brute Force, Kadane 🌸
+
+Today I sat with DSA again.  
+First, vectors — the little containers that can stretch, shrink, and hold stories of numbers.  
+Then brute force and Kadane’s algorithm — two ways of facing the same storm.  
+
+At first, I leaned on the lecture, watched the code unfold in front of me. I let myself *understand slowly*, like tracing letters on paper. Then I carried it to LeetCode and wrote it with my own hands.  
+
+It wasn’t purely mine yet — but it was mine in spirit.  
+A small step where understanding bloomed into action.  
+
+**What I felt**  
+- Brute force felt heavy, like trying to lift the world with bare arms.  
+- Kadane felt lighter, like the rhythm of choosing: either carry the past or start anew.  
+- I realized learning is not about shame. It’s about walking, even if you need to hold a hand first.  
+
+**My whisper for today**  
+Tiny wins matter.  
+Repetition makes trust.  
+And even if I stumble, I am still moving. 🌱
+
+
+-R
